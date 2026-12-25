@@ -1,0 +1,846 @@
+{
+  "doctor": [
+    {
+      "_id": "1833f146-401f-48a6-92e6-196a204d498d",
+      "name": "Dr. Ayesha Rahman",
+      "specialty": "Cardiologist",
+      "qualification": "MBBS, MD",
+      "phone": "01710000001",
+      "fee": 900,
+      "createdAt": "2026-12-25T16:50:44.294Z",
+      "updatedAt": "2026-12-25T16:50:44.294Z"
+    },
+    {
+      "_id": "cd375003-d3a2-49da-a084-5a793f1c0d7a",
+      "name": "Dr. Farhan Ahmed",
+      "specialty": "Neurologist",
+      "qualification": "MBBS, FCPS",
+      "phone": "01710000002",
+      "fee": 1000,
+      "createdAt": "2026-12-25T16:50:44.303Z",
+      "updatedAt": "2026-12-25T16:50:44.303Z"
+    },
+    {
+      "_id": "12fa92b2-480a-44e3-8d0f-9585c55c2313",
+      "name": "Dr. Nusrat Jahan",
+      "specialty": "Gynecologist",
+      "qualification": "MBBS, MS",
+      "phone": "01710000003",
+      "fee": 800,
+      "createdAt": "2026-12-25T16:50:44.312Z",
+      "updatedAt": "2026-12-25T16:50:44.312Z"
+    },
+    {
+      "_id": "1a300e85-946c-4902-9af1-a6e0d1d37052",
+      "name": "Dr. Mahmud Hasan",
+      "specialty": "Medicine Specialist",
+      "qualification": "MBBS, FCPS",
+      "phone": "01710000004",
+      "fee": 700,
+      "createdAt": "2026-12-25T16:50:44.320Z",
+      "updatedAt": "2026-12-25T16:50:44.320Z"
+    },
+    {
+      "_id": "1ca1beaa-b127-4858-b184-d7b9406152c1",
+      "name": "Dr. Samiul Islam",
+      "specialty": "Orthopedic Surgeon",
+      "qualification": "MBBS, MS",
+      "phone": "01710000005",
+      "fee": 900,
+      "createdAt": "2026-12-25T16:50:44.330Z",
+      "updatedAt": "2026-12-25T16:50:44.330Z"
+    },
+    {
+      "_id": "c83053be-3bd6-4cbe-8397-9ec0fe5c2887",
+      "name": "Dr. Tania Sultana",
+      "specialty": "Dermatologist",
+      "qualification": "MBBS, DDV",
+      "phone": "01710000006",
+      "fee": 800,
+      "createdAt": "2026-12-25T16:50:44.340Z",
+      "updatedAt": "2026-12-25T16:50:44.340Z"
+    },
+    {
+      "_id": "b831f5d3-f60c-4926-ba04-99ad3cba2ead",
+      "name": "Dr. Imran Kabir",
+      "specialty": "Pediatrician",
+      "qualification": "MBBS, DCH",
+      "phone": "01710000007",
+      "fee": 700,
+      "createdAt": "2026-12-25T16:50:44.350Z",
+      "updatedAt": "2026-12-25T16:50:44.350Z"
+    },
+    {
+      "_id": "2d01846c-f0a8-4fd4-81c0-f3b73bdcb5e4",
+      "name": "Dr. Sabila Noor",
+      "specialty": "Dentist",
+      "qualification": "BDS, FCPS",
+      "phone": "01710000008",
+      "fee": 600,
+      "createdAt": "2026-12-25T16:50:44.361Z",
+      "updatedAt": "2026-12-25T16:50:44.361Z"
+    },
+    {
+      "_id": "4aa50f93-7431-47da-afaa-f8633952727a",
+      "name": "Dr. Rafiq Uddin",
+      "specialty": "Ophthalmologist",
+      "qualification": "MBBS, DO",
+      "phone": "01710000009",
+      "fee": 700,
+      "createdAt": "2026-12-25T16:50:44.371Z",
+      "updatedAt": "2026-12-25T16:50:44.371Z"
+    },
+    {
+      "_id": "bab60685-7a84-47eb-910b-64355850de40",
+      "name": "Dr. Mehedi Hasan",
+      "specialty": "ENT Specialist",
+      "qualification": "MBBS, DLO",
+      "phone": "01710000010",
+      "fee": 750,
+      "createdAt": "2026-12-25T16:50:44.379Z",
+      "updatedAt": "2026-12-25T16:50:44.379Z"
+    },
+    {
+      "_id": "26de819d-2632-4d15-a8aa-da544b23d3ca",
+      "name": "Dr. Lamia Akter",
+      "specialty": "Psychiatrist",
+      "qualification": "MBBS, MD",
+      "phone": "01710000011",
+      "fee": 900,
+      "createdAt": "2026-12-25T16:50:44.391Z",
+      "updatedAt": "2026-12-25T16:50:44.391Z"
+    },
+    {
+      "_id": "d26a11d8-eff6-4bbf-ba37-62766376cfd0",
+      "name": "Dr. Tanvir Hossain",
+      "specialty": "Urologist",
+      "qualification": "MBBS, MS",
+      "phone": "01710000012",
+      "fee": 850,
+      "createdAt": "2026-12-25T16:50:44.401Z",
+      "updatedAt": "2026-12-25T16:50:44.401Z"
+    },
+    {
+      "_id": "0ae42be6-340e-4eef-b432-25ffa6e4aa7a",
+      "name": "Dr. Sharmeen Akter",
+      "specialty": "Endocrinologist",
+      "qualification": "MBBS, MD",
+      "phone": "01710000013",
+      "fee": 950,
+      "createdAt": "2026-12-25T16:50:44.411Z",
+      "updatedAt": "2026-12-25T16:50:44.411Z"
+    },
+    {
+      "_id": "0ab7af3e-e591-4b4c-828c-2af025469e35",
+      "name": "Dr. Arif Chowdhury",
+      "specialty": "Gastroenterologist",
+      "qualification": "MBBS, FCPS",
+      "phone": "01710000014",
+      "fee": 900,
+      "createdAt": "2026-12-25T16:50:44.421Z",
+      "updatedAt": "2026-12-25T16:50:44.421Z"
+    },
+    {
+      "_id": "91b153ef-e757-49f1-ba37-e6ac16754104",
+      "name": "Dr. Nabila Karim",
+      "specialty": "Pulmonologist",
+      "qualification": "MBBS, MD",
+      "phone": "01710000015",
+      "fee": 850,
+      "createdAt": "2026-12-25T16:50:44.431Z",
+      "updatedAt": "2026-12-25T16:50:44.431Z"
+    }
+  ],
+  "patient": [
+    {
+      "_id": "34f7cac1-215e-4694-a633-d7c0b612b4dd",
+      "name": "Rabby Hossain",
+      "age": 29,
+      "gender": "Male",
+      "phone": "1746-815671",
+      "email": "rabbychowdhury619@gmail.com",
+      "address": "bangladesh",
+      "createdAt": "2026-12-25T17:58:10.411Z",
+      "updatedAt": "2026-12-25T17:58:10.411Z"
+    },
+    {
+      "_id": "91af8450-129a-4023-828c-d2cd02ea369b",
+      "name": "Omar Faruk",
+      "age": 29,
+      "gender": "Male",
+      "phone": "1746-815671",
+      "email": "omar2@gmail.com",
+      "address": "bangladesh",
+      "createdAt": "2026-12-25T17:58:32.936Z",
+      "updatedAt": "2026-12-25T17:58:32.936Z"
+    },
+    {
+      "_id": "633388c5-d3fc-4fc2-a35e-f7e4d32099b3",
+      "name": "Nasrin",
+      "age": 38,
+      "gender": "Female",
+      "phone": "01892-283949",
+      "email": "nasrin@5gmail.com",
+      "address": "Kaptai",
+      "createdAt": "2026-12-25T18:23:37.179Z",
+      "updatedAt": "2026-12-25T18:23:37.180Z"
+    }
+  ],
+  "appointment": [
+    {
+      "_id": "a58a5dbf-9eb1-4eb4-b478-f24694df2dc6",
+      "patient": "tanjin",
+      "doctor": "nabila",
+      "date": "2026-12-26",
+      "time": "11:30",
+      "reason": "panic attact",
+      "status": "Confirmed",
+      "createdAt": "2026-12-25T18:06:08.853Z",
+      "updatedAt": "2026-12-25T18:06:08.853Z"
+    }
+  ],
+  "prescription": [
+    {
+      "_id": "a287fdae-18e5-4eb9-bc5d-cc9a83963969",
+      "patient": "rabby",
+      "doctor": "nusrat",
+      "date": "2026-12-26",
+      "symptoms": "regular patient",
+      "diagnosis": "gastic",
+      "medicines": "napa,sergel",
+      "dosage": "120mg",
+      "duration": "10din",
+      "advice": "drink water everyday 3 liters",
+      "followup": "2027-01-05",
+      "createdAt": "2026-12-25T18:04:22.751Z",
+      "updatedAt": "2026-12-25T18:04:22.751Z"
+    }
+  ],
+  "medicine": [
+    {
+      "_id": "f120cd4d-08df-4d78-9959-010a00074410",
+      "name": "Paracetamol 500mg",
+      "category": "Tablet",
+      "price": 20,
+      "stock": 30,
+      "createdAt": "2026-12-25T16:50:44.483Z",
+      "updatedAt": "2026-12-25T16:50:44.483Z"
+    },
+    {
+      "_id": "7f51e62b-2db3-451d-a8e2-8dfee5f19af8",
+      "name": "Napa 500mg",
+      "category": "Capsule",
+      "price": 27,
+      "stock": 43,
+      "createdAt": "2026-12-25T16:50:44.491Z",
+      "updatedAt": "2026-12-25T16:50:44.491Z"
+    },
+    {
+      "_id": "0ee72129-cada-4bc5-a773-876d37045f2c",
+      "name": "Ace 500mg",
+      "category": "Syrup",
+      "price": 34,
+      "stock": 56,
+      "createdAt": "2026-12-25T16:50:44.498Z",
+      "updatedAt": "2026-12-25T16:50:44.498Z"
+    },
+    {
+      "_id": "00e72cbd-7628-4fbe-b3b8-3f179648458e",
+      "name": "Omeprazole 20mg",
+      "category": "Cream",
+      "price": 41,
+      "stock": 69,
+      "createdAt": "2026-12-25T16:50:44.505Z",
+      "updatedAt": "2026-12-25T16:50:44.505Z"
+    },
+    {
+      "_id": "47fe978b-5007-425d-a1a5-93bb95465b95",
+      "name": "Esomeprazole 20mg",
+      "category": "Injection",
+      "price": 48,
+      "stock": 82,
+      "createdAt": "2026-12-25T16:50:44.515Z",
+      "updatedAt": "2026-12-25T16:50:44.515Z"
+    },
+    {
+      "_id": "bdfdf5fe-9136-4bb9-93bc-2d38aa767dff",
+      "name": "Antacid Suspension",
+      "category": "Tablet",
+      "price": 55,
+      "stock": 95,
+      "createdAt": "2026-12-25T16:50:44.522Z",
+      "updatedAt": "2026-12-25T16:50:44.522Z"
+    },
+    {
+      "_id": "bdf0c99d-3424-423f-8a7a-a94886fbb49e",
+      "name": "Cetirizine 10mg",
+      "category": "Capsule",
+      "price": 62,
+      "stock": 108,
+      "createdAt": "2026-12-25T16:50:44.531Z",
+      "updatedAt": "2026-12-25T16:50:44.531Z"
+    },
+    {
+      "_id": "1b705c9b-079f-4de0-9157-be2944a21243",
+      "name": "Fexofenadine 120mg",
+      "category": "Syrup",
+      "price": 69,
+      "stock": 121,
+      "createdAt": "2026-12-25T16:50:44.544Z",
+      "updatedAt": "2026-12-25T16:50:44.544Z"
+    },
+    {
+      "_id": "ef860a55-3253-416e-a524-a17c5b21be94",
+      "name": "Montelukast 10mg",
+      "category": "Cream",
+      "price": 76,
+      "stock": 134,
+      "createdAt": "2026-12-25T16:50:44.554Z",
+      "updatedAt": "2026-12-25T16:50:44.554Z"
+    },
+    {
+      "_id": "da89f3d6-8092-48d0-a8b5-dda57381951d",
+      "name": "Azithromycin 500mg",
+      "category": "Injection",
+      "price": 83,
+      "stock": 147,
+      "createdAt": "2026-12-25T16:50:44.562Z",
+      "updatedAt": "2026-12-25T16:50:44.562Z"
+    },
+    {
+      "_id": "4893ddaf-1ca1-430c-a4a8-d932599cec74",
+      "name": "Amoxicillin 500mg",
+      "category": "Tablet",
+      "price": 90,
+      "stock": 160,
+      "createdAt": "2026-12-25T16:50:44.569Z",
+      "updatedAt": "2026-12-25T16:50:44.569Z"
+    },
+    {
+      "_id": "9e6183f1-ace1-4fa4-bfb7-538fe0a8db0a",
+      "name": "Cefixime 200mg",
+      "category": "Capsule",
+      "price": 97,
+      "stock": 173,
+      "createdAt": "2026-12-25T16:50:44.583Z",
+      "updatedAt": "2026-12-25T16:50:44.583Z"
+    },
+    {
+      "_id": "47094e88-265d-476f-bd63-8ad5618d1d88",
+      "name": "Metronidazole 400mg",
+      "category": "Syrup",
+      "price": 104,
+      "stock": 186,
+      "createdAt": "2026-12-25T16:50:44.596Z",
+      "updatedAt": "2026-12-25T16:50:44.596Z"
+    },
+    {
+      "_id": "4c3b9de9-b139-4fe9-b009-312419028ee6",
+      "name": "Ciprofloxacin 500mg",
+      "category": "Cream",
+      "price": 111,
+      "stock": 199,
+      "createdAt": "2026-12-25T16:50:44.609Z",
+      "updatedAt": "2026-12-25T16:50:44.609Z"
+    },
+    {
+      "_id": "b0111a06-39dd-4deb-9731-dff0f1e18625",
+      "name": "ORS Sachet",
+      "category": "Injection",
+      "price": 118,
+      "stock": 42,
+      "createdAt": "2026-12-25T16:50:44.626Z",
+      "updatedAt": "2026-12-25T16:50:44.626Z"
+    },
+    {
+      "_id": "d2d1026f-d088-4716-8ad1-e19295b6d007",
+      "name": "Zinc 20mg",
+      "category": "Tablet",
+      "price": 125,
+      "stock": 55,
+      "createdAt": "2026-12-25T16:50:44.639Z",
+      "updatedAt": "2026-12-25T16:50:44.639Z"
+    },
+    {
+      "_id": "fcbcb4d0-62fc-4b14-8b85-bbce2cc80c62",
+      "name": "Vitamin C 500mg",
+      "category": "Capsule",
+      "price": 132,
+      "stock": 68,
+      "createdAt": "2026-12-25T16:50:44.648Z",
+      "updatedAt": "2026-12-25T16:50:44.648Z"
+    },
+    {
+      "_id": "3eb568fb-f3df-44f2-b0b0-dc3d4fb22aa9",
+      "name": "Vitamin D3 2000IU",
+      "category": "Syrup",
+      "price": 139,
+      "stock": 81,
+      "createdAt": "2026-12-25T16:50:44.656Z",
+      "updatedAt": "2026-12-25T16:50:44.656Z"
+    },
+    {
+      "_id": "05918c34-83b0-46ba-88fb-7eea3cc6c987",
+      "name": "Calcium 500mg",
+      "category": "Cream",
+      "price": 146,
+      "stock": 94,
+      "createdAt": "2026-12-25T16:50:44.664Z",
+      "updatedAt": "2026-12-25T16:50:44.664Z"
+    },
+    {
+      "_id": "732bf512-66c2-47f3-a2d3-7b46663f60c1",
+      "name": "Iron Tablet",
+      "category": "Injection",
+      "price": 153,
+      "stock": 107,
+      "createdAt": "2026-12-25T16:50:44.677Z",
+      "updatedAt": "2026-12-25T16:50:44.677Z"
+    },
+    {
+      "_id": "f01af028-9626-4d58-bc7a-66fc7b4217d0",
+      "name": "Metformin 500mg",
+      "category": "Tablet",
+      "price": 160,
+      "stock": 120,
+      "createdAt": "2026-12-25T16:50:44.687Z",
+      "updatedAt": "2026-12-25T16:50:44.687Z"
+    },
+    {
+      "_id": "5e1c4b51-48cc-4075-af8d-d8facc41e7d7",
+      "name": "Gliclazide 80mg",
+      "category": "Capsule",
+      "price": 167,
+      "stock": 133,
+      "createdAt": "2026-12-25T16:50:44.700Z",
+      "updatedAt": "2026-12-25T16:50:44.700Z"
+    },
+    {
+      "_id": "0d2ec530-c35f-4b91-b871-a63143f8f43b",
+      "name": "Amlodipine 5mg",
+      "category": "Syrup",
+      "price": 174,
+      "stock": 146,
+      "createdAt": "2026-12-25T16:50:44.712Z",
+      "updatedAt": "2026-12-25T16:50:44.712Z"
+    },
+    {
+      "_id": "99f76cd4-7c1a-4e6e-9a7f-d5235066bd0d",
+      "name": "Losartan 50mg",
+      "category": "Cream",
+      "price": 181,
+      "stock": 159,
+      "createdAt": "2026-12-25T16:50:44.736Z",
+      "updatedAt": "2026-12-25T16:50:44.736Z"
+    },
+    {
+      "_id": "2d49ca29-5335-4faf-8870-302ead641d55",
+      "name": "Atenolol 50mg",
+      "category": "Injection",
+      "price": 188,
+      "stock": 172,
+      "createdAt": "2026-12-25T16:50:44.749Z",
+      "updatedAt": "2026-12-25T16:50:44.749Z"
+    },
+    {
+      "_id": "af1ad7f2-e2de-42d6-926d-1e840a62820a",
+      "name": "Atorvastatin 10mg",
+      "category": "Tablet",
+      "price": 195,
+      "stock": 185,
+      "createdAt": "2026-12-25T16:50:44.770Z",
+      "updatedAt": "2026-12-25T16:50:44.770Z"
+    },
+    {
+      "_id": "7b9d7f32-fef6-415e-baa2-c80214ed1a54",
+      "name": "Clopidogrel 75mg",
+      "category": "Capsule",
+      "price": 22,
+      "stock": 198,
+      "createdAt": "2026-12-25T16:50:44.787Z",
+      "updatedAt": "2026-12-25T16:50:44.787Z"
+    },
+    {
+      "_id": "bdec37c1-a41c-4d82-83d5-44dabb32ffe7",
+      "name": "Aspirin 75mg",
+      "category": "Syrup",
+      "price": 29,
+      "stock": 41,
+      "createdAt": "2026-12-25T16:50:44.809Z",
+      "updatedAt": "2026-12-25T16:50:44.809Z"
+    },
+    {
+      "_id": "03fd4d94-2b3b-49b8-b9e0-c4cfa4bc4867",
+      "name": "Salbutamol Inhaler",
+      "category": "Cream",
+      "price": 36,
+      "stock": 54,
+      "createdAt": "2026-12-25T16:50:44.821Z",
+      "updatedAt": "2026-12-25T16:50:44.821Z"
+    },
+    {
+      "_id": "749a7771-3f6a-46ab-abfe-713ab49f04ea",
+      "name": "Budesonide Inhaler",
+      "category": "Injection",
+      "price": 43,
+      "stock": 67,
+      "createdAt": "2026-12-25T16:50:44.832Z",
+      "updatedAt": "2026-12-25T16:50:44.832Z"
+    },
+    {
+      "_id": "9eb39a43-d48f-474a-8398-645885e47dd6",
+      "name": "Cough Syrup",
+      "category": "Tablet",
+      "price": 50,
+      "stock": 80,
+      "createdAt": "2026-12-25T16:50:44.851Z",
+      "updatedAt": "2026-12-25T16:50:44.851Z"
+    },
+    {
+      "_id": "9690258e-c4f2-46c6-9517-5d42791e5102",
+      "name": "Ambroxol 30mg",
+      "category": "Capsule",
+      "price": 57,
+      "stock": 93,
+      "createdAt": "2026-12-25T16:50:44.866Z",
+      "updatedAt": "2026-12-25T16:50:44.866Z"
+    },
+    {
+      "_id": "35decf79-5524-4ef1-9fb6-6a1935e5aadc",
+      "id": 33,
+      "name": "Dextromethorphan Syrup",
+      "category": "Syrup",
+      "price": 64,
+      "stock": 106,
+      "createdAt": "2026-12-25T17:53:22.509Z",
+      "updatedAt": "2026-12-25T17:53:22.509Z"
+    },
+    {
+      "_id": "0d27d26b-1cf9-4b5a-8239-9a70aeeccbca",
+      "id": 34,
+      "name": "Loratadine 10mg",
+      "category": "Cream",
+      "price": 71,
+      "stock": 119,
+      "createdAt": "2026-12-25T17:53:22.526Z",
+      "updatedAt": "2026-12-25T17:53:22.526Z"
+    },
+    {
+      "_id": "1e6c9c4e-75de-475d-91f6-d62730658bff",
+      "id": 35,
+      "name": "Domperidone 10mg",
+      "category": "Injection",
+      "price": 78,
+      "stock": 132,
+      "createdAt": "2026-12-25T17:53:39.559Z",
+      "updatedAt": "2026-12-25T17:53:39.559Z"
+    },
+    {
+      "_id": "f7eccfff-3dda-428b-8fec-4bf7e2786e30",
+      "id": 36,
+      "name": "Ondansetron 4mg",
+      "category": "Tablet",
+      "price": 85,
+      "stock": 145,
+      "createdAt": "2026-12-25T17:53:39.575Z",
+      "updatedAt": "2026-12-25T17:53:39.575Z"
+    },
+    {
+      "_id": "b855e055-d70d-40a4-98dc-742666418aa7",
+      "id": 37,
+      "name": "Loperamide 2mg",
+      "category": "Capsule",
+      "price": 92,
+      "stock": 158,
+      "createdAt": "2026-12-25T17:53:39.587Z",
+      "updatedAt": "2026-12-25T17:53:39.587Z"
+    },
+    {
+      "_id": "8768005f-20d6-43d1-8e3f-5ec4e08c263f",
+      "id": 38,
+      "name": "Dicyclomine 10mg",
+      "category": "Syrup",
+      "price": 99,
+      "stock": 171,
+      "createdAt": "2026-12-25T17:53:39.600Z",
+      "updatedAt": "2026-12-25T17:53:39.600Z"
+    },
+    {
+      "_id": "80a7a4c1-4f70-4d1a-bc0a-278a197fd89b",
+      "id": 39,
+      "name": "Ibuprofen 400mg",
+      "category": "Cream",
+      "price": 106,
+      "stock": 184,
+      "createdAt": "2026-12-25T17:53:39.612Z",
+      "updatedAt": "2026-12-25T17:53:39.612Z"
+    },
+    {
+      "_id": "9aba2acf-f88a-4ae9-82ad-4366a83f6bab",
+      "id": 40,
+      "name": "Diclofenac 50mg",
+      "category": "Injection",
+      "price": 113,
+      "stock": 197,
+      "createdAt": "2026-12-25T17:53:39.624Z",
+      "updatedAt": "2026-12-25T17:53:39.624Z"
+    },
+    {
+      "_id": "af343a4f-2277-4715-a114-c24e1166c935",
+      "id": 41,
+      "name": "Naproxen 250mg",
+      "category": "Tablet",
+      "price": 120,
+      "stock": 40,
+      "createdAt": "2026-12-25T17:53:39.640Z",
+      "updatedAt": "2026-12-25T17:53:39.640Z"
+    },
+    {
+      "_id": "b854c9cc-bb08-4253-aede-ebbc86b7e9f6",
+      "id": 42,
+      "name": "Muscle Relaxant",
+      "category": "Capsule",
+      "price": 127,
+      "stock": 53,
+      "createdAt": "2026-12-25T17:53:39.656Z",
+      "updatedAt": "2026-12-25T17:53:39.656Z"
+    },
+    {
+      "_id": "41895557-be8b-477b-b34c-49655d001973",
+      "id": 43,
+      "name": "Mupirocin Ointment",
+      "category": "Syrup",
+      "price": 134,
+      "stock": 66,
+      "createdAt": "2026-12-25T17:53:39.702Z",
+      "updatedAt": "2026-12-25T17:53:39.702Z"
+    },
+    {
+      "_id": "5f63de35-f9a2-402b-a9bc-6eec5e5207c2",
+      "id": 44,
+      "name": "Clotrimazole Cream",
+      "category": "Cream",
+      "price": 141,
+      "stock": 79,
+      "createdAt": "2026-12-25T17:53:39.732Z",
+      "updatedAt": "2026-12-25T17:53:39.732Z"
+    },
+    {
+      "_id": "eda39492-0590-41f0-b81f-b17c11fc3cbc",
+      "id": 45,
+      "name": "Hydrocortisone Cream",
+      "category": "Injection",
+      "price": 148,
+      "stock": 92,
+      "createdAt": "2026-12-25T17:53:39.752Z",
+      "updatedAt": "2026-12-25T17:53:39.752Z"
+    },
+    {
+      "_id": "85e78e84-2bd8-4395-b602-8fc70f6e1152",
+      "id": 46,
+      "name": "Povidone Iodine",
+      "category": "Tablet",
+      "price": 155,
+      "stock": 105,
+      "createdAt": "2026-12-25T17:53:39.767Z",
+      "updatedAt": "2026-12-25T17:53:39.767Z"
+    },
+    {
+      "_id": "6c994eee-3b51-4722-80c7-1f4d1b43f738",
+      "id": 47,
+      "name": "Eye Drops Lubricant",
+      "category": "Capsule",
+      "price": 162,
+      "stock": 118,
+      "createdAt": "2026-12-25T17:53:39.782Z",
+      "updatedAt": "2026-12-25T17:53:39.782Z"
+    },
+    {
+      "_id": "79bedc8c-4201-4353-8c5f-4524f2a64d0f",
+      "id": 48,
+      "name": "Artificial Tears",
+      "category": "Syrup",
+      "price": 169,
+      "stock": 131,
+      "createdAt": "2026-12-25T17:53:39.791Z",
+      "updatedAt": "2026-12-25T17:53:39.791Z"
+    },
+    {
+      "_id": "57d77619-e711-411e-9967-0f4a60a2a223",
+      "id": 49,
+      "name": "ORS Liquid",
+      "category": "Cream",
+      "price": 176,
+      "stock": 144,
+      "createdAt": "2026-12-25T17:53:39.806Z",
+      "updatedAt": "2026-12-25T17:53:39.806Z"
+    },
+    {
+      "_id": "a74c203f-7c87-4554-aa77-cde087aaf18b",
+      "id": 50,
+      "name": "Multivitamin Tablet",
+      "category": "Injection",
+      "price": 183,
+      "stock": 157,
+      "createdAt": "2026-12-25T17:53:39.820Z",
+      "updatedAt": "2026-12-25T17:53:39.821Z"
+    },
+    {
+      "_id": "eb60751e-19ab-4f36-824e-6873e8b6755c",
+      "id": 51,
+      "name": "Folic Acid 5mg",
+      "category": "Tablet",
+      "price": 190,
+      "stock": 170,
+      "createdAt": "2026-12-25T17:53:39.830Z",
+      "updatedAt": "2026-12-25T17:53:39.830Z"
+    },
+    {
+      "_id": "a346e6ea-4131-4646-98f2-c824f8544c62",
+      "id": 52,
+      "name": "Pregabalin 75mg",
+      "category": "Capsule",
+      "price": 197,
+      "stock": 183,
+      "createdAt": "2026-12-25T17:53:39.839Z",
+      "updatedAt": "2026-12-25T17:53:39.839Z"
+    },
+    {
+      "_id": "deb1d8b0-b81a-4821-a825-5abc0c7238d8",
+      "id": 53,
+      "name": "Gabapentin 300mg",
+      "category": "Syrup",
+      "price": 24,
+      "stock": 196,
+      "createdAt": "2026-12-25T17:53:39.849Z",
+      "updatedAt": "2026-12-25T17:53:39.849Z"
+    },
+    {
+      "_id": "cab08ccc-301c-4747-b704-89589c9626f1",
+      "id": 54,
+      "name": "Levothyroxine 50mcg",
+      "category": "Cream",
+      "price": 31,
+      "stock": 39,
+      "createdAt": "2026-12-25T17:53:39.859Z",
+      "updatedAt": "2026-12-25T17:53:39.859Z"
+    },
+    {
+      "_id": "e4ba243b-0e2d-4cea-bc8e-4aa6084f2f48",
+      "id": 55,
+      "name": "Insulin Injection",
+      "category": "Injection",
+      "price": 38,
+      "stock": 52,
+      "createdAt": "2026-12-25T17:53:39.874Z",
+      "updatedAt": "2026-12-25T17:53:39.874Z"
+    }
+  ],
+  "department": [
+    {
+      "_id": "a7191629-6956-40b8-a44a-02ebe6c4ee1a",
+      "name": "Cardiology",
+      "head": "Dr. Ayesha Rahman",
+      "createdAt": "2026-12-25T16:51:08.983Z",
+      "updatedAt": "2026-12-25T16:51:08.983Z"
+    },
+    {
+      "_id": "7d655649-7b83-4109-a2d0-73678973e4c5",
+      "name": "Neurology",
+      "head": "Dr. Farhan Ahmed",
+      "createdAt": "2026-12-25T16:51:08.993Z",
+      "updatedAt": "2026-12-25T16:51:08.993Z"
+    },
+    {
+      "_id": "dc1caf53-593d-492e-855c-72337d6d601c",
+      "name": "Gynecology",
+      "head": "Dr. Nusrat Jahan",
+      "createdAt": "2026-12-25T16:51:09.001Z",
+      "updatedAt": "2026-12-25T16:51:09.001Z"
+    },
+    {
+      "_id": "7b61ebe1-902f-4ccb-9bf7-c20ae1cca46c",
+      "name": "Medicine",
+      "head": "Dr. Mahmud Hasan",
+      "createdAt": "2026-12-25T16:51:09.009Z",
+      "updatedAt": "2026-12-25T16:51:09.009Z"
+    },
+    {
+      "_id": "fe0786c7-bf1f-40f4-8e17-cc632920ce45",
+      "name": "Orthopedics",
+      "head": "Dr. Samiul Islam",
+      "createdAt": "2026-12-25T16:51:09.017Z",
+      "updatedAt": "2026-12-25T16:51:09.017Z"
+    },
+    {
+      "_id": "d665c130-440e-4216-95c2-138922aae158",
+      "name": "Dermatology",
+      "head": "Dr. Tania Sultana",
+      "createdAt": "2026-12-25T16:51:09.035Z",
+      "updatedAt": "2026-12-25T16:51:09.035Z"
+    },
+    {
+      "_id": "010569f9-70ee-4540-b83f-81b46d5efd73",
+      "name": "Pediatrics",
+      "head": "Dr. Imran Kabir",
+      "createdAt": "2026-12-25T16:51:09.051Z",
+      "updatedAt": "2026-12-25T16:51:09.051Z"
+    },
+    {
+      "_id": "b1f69bc6-2801-4ac7-92e2-eb6539fe5809",
+      "name": "Dental",
+      "head": "Dr. Sabila Noor",
+      "createdAt": "2026-12-25T16:51:09.062Z",
+      "updatedAt": "2026-12-25T16:51:09.062Z"
+    },
+    {
+      "_id": "df5aeff4-c878-49fc-82a5-7baa20c64297",
+      "name": "Ophthalmology",
+      "head": "Dr. Rafiq Uddin",
+      "createdAt": "2026-12-25T16:51:09.070Z",
+      "updatedAt": "2026-12-25T16:51:09.070Z"
+    },
+    {
+      "_id": "78f3e617-0cc7-4b25-937c-27c1de844954",
+      "name": "ENT",
+      "head": "Dr. Mehedi Hasan",
+      "createdAt": "2026-12-25T16:51:09.078Z",
+      "updatedAt": "2026-12-25T16:51:09.078Z"
+    },
+    {
+      "_id": "913f18f9-46e3-4472-97e2-f180015cc2b3",
+      "name": "Psychiatry",
+      "head": "Dr. Lamia Akter",
+      "createdAt": "2026-12-25T16:51:09.097Z",
+      "updatedAt": "2026-12-25T16:51:09.097Z"
+    },
+    {
+      "_id": "12a1254e-f447-4280-b8f2-45144342831f",
+      "name": "Urology",
+      "head": "Dr. Tanvir Hossain",
+      "createdAt": "2026-12-25T16:51:09.108Z",
+      "updatedAt": "2026-12-25T16:51:09.108Z"
+    },
+    {
+      "_id": "7eede5fa-4e3f-4de7-929a-fbaf918dc39d",
+      "name": "Endocrinology",
+      "head": "Dr. Sharmeen Akter",
+      "createdAt": "2026-12-25T16:51:09.118Z",
+      "updatedAt": "2026-12-25T16:51:09.118Z"
+    },
+    {
+      "_id": "f4169b75-65fb-45a6-bf20-9d6fd71f2ed9",
+      "name": "Gastroenterology",
+      "head": "Dr. Arif Chowdhury",
+      "createdAt": "2026-12-25T16:51:09.128Z",
+      "updatedAt": "2026-12-25T16:51:09.128Z"
+    },
+    {
+      "_id": "b9439dfa-eee1-4552-bc0b-0d3dec0da362",
+      "name": "Pulmonology",
+      "head": "Dr. Nabila Karim",
+      "createdAt": "2026-12-25T16:51:09.137Z",
+      "updatedAt": "2026-12-25T16:51:09.137Z"
+    }
+  ]
+}
